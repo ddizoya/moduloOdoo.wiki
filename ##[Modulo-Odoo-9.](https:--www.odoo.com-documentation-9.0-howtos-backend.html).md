@@ -1,4 +1,4 @@
-##[Modulo Odoo 9.](https://www.odoo.com/documentation/9.0/howtos/backend.html)
+
     Cada paso detallado a continuación, se corresponde a un commit hecho. 
     Para más información, ver los commits del proyecto.
 * Continuamos desde el modelo trabajado por Damián.
