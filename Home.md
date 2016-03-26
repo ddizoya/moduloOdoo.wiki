@@ -1,5 +1,6 @@
 ##[Modulo Odoo 9.](https://www.odoo.com/documentation/9.0/howtos/backend.html)
-    Cada paso detallado a continuación, se corresponde a un commit hecho. Para más información, ver los commits del proyecto.
+    Cada paso detallado a continuación, se corresponde a un commit hecho. 
+    Para más información, ver los commits del proyecto.
 * Continuamos desde el modelo trabajado por Damián.
 * Creamos partner.xml, y lo agregamos a __ openerp __.py, y creamos partner.py, y lo importamos en __ init __.py
 * Siguiendo el tutorial, damos forma a partner.xml y partner.py.
