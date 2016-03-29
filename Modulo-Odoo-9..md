@@ -4,7 +4,7 @@
     Para más información, ver los commits del proyecto.
 
 ##Introducción.
-Para conectarme a Odoo, básicamente, ya con la MV instalada _(omito la explicación de la instalación)_, simplemente debemos desde NetBeans crear un proyecto en PHP, y configurar la opción de poder acceder a la MV por SFTP/SSH.
+Para conectarme a Odoo, básicamente, ya con la MV instalada _(omito la explicación de la instalación)_, simplemente debemos desde NetBeans crear un proyecto en PHP, y configurar la opción de poder acceder a la MV por SFTP/SSH _(Properties > Run Configuration)_.
 
 En esas opciones, simplemente tenemos que agregar la dirección de nuestra máquina, el puerto empleado (por defecto, el 22), y la carpeta de destino en la que se alojará nuestro módulo (/opt/odoo/addons).
 
